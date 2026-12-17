@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Квиз-калькулятор стоимости лечения для стоматологии: демо-проект.">
+  <title>Квиз-калькулятор · стоматология · демо</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true">С</div>
+      <div class="brand-text">
+        <strong id="clinicName"></strong>
+        <span id="clinicTagline"></span>
+      </div>
+      <span id="demoBadge" class="demo-badge" hidden>демо</span>
+    </header>
+
+    <section id="screen" class="screen" aria-live="polite"></section>
+
+    <footer id="footerDisclaimer" class="disclaimer"></footer>
+  </main>
+
+  <noscript>Для работы квиза включите JavaScript.</noscript>
+
+  <script src="config.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
